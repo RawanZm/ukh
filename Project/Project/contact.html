@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact Us</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+  </head>
+
+  <body>
+    <section id="box">
+      <nav id="navbar">
+        <a href="index.html" class="nav-link">Home</a>
+
+        <span class="dropdown">
+          <span class="nav-link">New Release</span>
+          <a href="latest.html" class="dropdown-menu">Latest Movies</a>
+        </span>
+
+        <a href="about/about.html" class="nav-link">About Us</a>
+        <a href="movies.html" class="nav-link">Movies</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="https://www.google.com" target="_blank" class="nav-link"
+          >Google</a
+        >
+      </nav>
+
+      <h1>Contact Us</h1>
+      <p>Please send us your message below.</p>
+
+      <form action="" method="post" class="contact-form">
+        <label for="fullname">Full Name</label><br />
+        <input type="text" id="fullname" name="fullname" required />
+        <br /><br />
+
+        <label for="email">Email</label><br />
+        <input type="email" id="email" name="email" required />
+        <br /><br />
+
+        <p>Gender</p>
+        <input type="radio" id="male" name="gender" value="male" />
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female" />
+        <label for="female">Female</label>
+        <br /><br />
+
+        <label for="topic">Favorite Topic</label><br />
+        <select id="topic" name="topic">
+          <option>HTML</option>
+          <option>CSS</option>
+          <option>JavaScript</option>
+        </select>
+        <br /><br />
+
+        <label for="message">Your Message</label><br />
+        <textarea id="message" name="message" rows="4" cols="30"></textarea>
+        <br /><br />
+
+        <input type="checkbox" id="agree" required />
+        <label for="agree">I agree to terms</label>
+        <br /><br />
+
+        <input type="submit" value="Send" />
+        <input type="reset" value="Clear" />
+      </form>
+    </section>
+  </body>
+</html>
